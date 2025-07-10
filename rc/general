@@ -95,9 +95,9 @@ vnoremap * "zy:let @/ = @z<CR>n
 " vnoremap j :m '>+1<CR>gv=gv
 " vnoremap k :m '<-2<CR>gv=gv
 
-" ctrl+s で保存
+" Ctrl+S で保存
 nnoremap <C-s> :w<CR>
-inoremap <C-s> <ESC>:w<CR>
+inoremap <C-s> <C-c>:w<CR>
 
 "----------------------------------------------------------------------------
 " バッファ管理関連
