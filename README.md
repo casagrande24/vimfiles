@@ -14,7 +14,7 @@ vim 環境を、Linux/Mac/Cygwin/Windows で共有します。
 
 ### For Linux(vim)
       $ cd
-      $ git clone git://github.com/casagrande24/vimfiles.git .vim
+      $ git clone git@github.com:casagrande24/vimfiles.git .vim
       $ cp .vim/sample/.vimrc .
 
       $ cd .vim
